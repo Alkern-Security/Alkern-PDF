@@ -1,0 +1,1 @@
+JAR mode only: download `Stirling-PDF-with-login.jar` from the official [v3.5.0 release](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.5.0), check its SHA-256 against the release page and put it here. `*.jar` is git-ignored.

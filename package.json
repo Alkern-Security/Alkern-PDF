@@ -1,0 +1,13 @@
+{
+  "name": "alkern-pdf",
+  "private": true,
+  "license": "MIT",
+  "description": "Alkern PDF: Stirling-PDF (pinned) on localhost with your own name and logos, analytics off",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alkern-projects/Alkern-PDF.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}

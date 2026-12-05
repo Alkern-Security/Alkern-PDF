@@ -1,0 +1,31 @@
+# Alkern PDF = Stirling-PDF (pinned) with your own name and logos.
+# Localhost only, no login. Upgrade: change the tag, read the release notes first.
+services:
+  pdf-tools:
+    image: docker.stirlingpdf.com/stirlingtools/stirling-pdf:3.5.0
+    container_name: alkern-pdf
+    ports:
+      - "127.0.0.1:3700:8080"
+    environment:
+      SECURITY_ENABLELOGIN: "false"
+      UI_APPNAMENAVBAR: "Alkern PDF"
+      SYSTEM_DEFAULTLOCALE: "en-US"
+      SYSTEM_ENABLEANALYTICS: "false"
+      SYSTEM_ENABLEPOSTHOG: "false"
+      SYSTEM_ENABLESCARF: "false"
+      SYSTEM_ENABLEFEEDBACK: "false"
+      SYSTEM_SHOWUPDATE: "false"
+      SYSTEM_ENABLEDESKTOPINSTALLSLIDE: "false"
+      UI_DEFAULTHIDEUNAVAILABLETOOLS: "true"
+      UI_DEFAULTHIDEUNAVAILABLECONVERSIONS: "true"
+      UI_HIDEDISABLEDTOOLS_GOOGLEDRIVE: "true"
+      UI_HIDEDISABLEDTOOLS_MOBILEQRSCANNER: "true"
+      SYSTEM_ENABLEMOBILESCANNER: "false"
+      SYSTEM_ENABLEMOBILESIGNATURE: "false"
+    volumes:
+      - ./configs:/configs
+      - ./logs:/logs
+      - ./storage:/storage
+      - ./pipeline:/pipeline
+      - ./customFiles:/customFiles
+    restart: "no"

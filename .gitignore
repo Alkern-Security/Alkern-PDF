@@ -1,0 +1,39 @@
+# Secrets
+.env
+
+# Stirling-PDF runtime data (settings.yml, user database, uploaded files, logs)
+configs/
+logs/
+storage/
+pipeline/
+tessdata/
+
+# Engine binaries (installed by the user, never committed)
+bin/*.jar
+
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Your logos (scripts/branding.js writes the set from branding/*.png)
+branding/*.png
+customFiles/static/modern-logo/
+customFiles/static/classic-logo/
+customFiles/static/favicon.*
+
+# Generated from the JAR by scripts/debrand.js (start.bat runs it when missing)
+customFiles/static/assets/
+customFiles/static/index.html
+customFiles/static/manifest.json
+customFiles/static/site.webmanifest
+customFiles/static/locales/
+customFiles/static/**/*.gz
+customFiles/static/**/*.br
+customFiles/static/*.gz
+customFiles/static/*.br
+
+# Server secrets
+server/.env
+server/secrets/
+server/secrets-env/
+server/certs/
