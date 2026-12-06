@@ -53,3 +53,10 @@ Upgrade: change the tag in `docker-compose.yml` (and the JAR), read the release 
 ## License
 
 MIT for the files in this repository, see `LICENSE`. Stirling-PDF itself is licensed by its authors (see their repository); this project only configures and patches the UI of an unmodified official release on your machine. Not affiliated with Stirling-Tools.
+
+## Support
+This tool is free and open source. If it saves you some time, you can support the work here:
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Alkern-F2A33A?logo=ko-fi&logoColor=white)](https://ko-fi.com/alkern)
+
+Contact: [LinkedIn](https://www.linkedin.com/in/kevinalkern) · [Ko-fi](https://ko-fi.com/alkern)
